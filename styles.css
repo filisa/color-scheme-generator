@@ -35,6 +35,7 @@ h2 {
 }
 
 .choose-color-and-scheme-form {
+	margin-top: 3vw;
 	display: grid;
 	grid-template-columns: 0.5fr 1.8fr 0.5fr 0.5fr;
 	padding: clamp(1rem, 4vw, 3rem);
@@ -207,6 +208,9 @@ select::picker-icon {
 	h2 {
 		margin: 4vw;
 	}
+	.logo {
+		display: none;
+	}
 }
 
 footer {
@@ -215,4 +219,22 @@ footer {
 	font-family: var(--base-font);
 	font-weight: 100;
 	text-align: center;
+}
+
+.logo {
+	background-color: #21262d;
+	width: fit-content;
+	padding: 0.4vw;
+	margin: 2vw;
+	border-radius: 20px;
+	font-family: var(--base-font);
+	font-weight: 100;
+	position: absolute;
+	top: 5px;
+	text-align: center;
+	border: 3px solid rgb(255, 255, 255);
+}
+
+.logo-img {
+	height: 3vw;
 }

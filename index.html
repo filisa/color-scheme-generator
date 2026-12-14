@@ -6,9 +6,19 @@
 		<title>Color Scheme Generator</title>
 		<link rel="stylesheet" href="styles.css" />
 		<script src="script.js" defer></script>
+		<link
+			rel="icon"
+			type="image/x-icon"
+			href="src/images/palette_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png"
+		/>
 	</head>
 	<body>
 		<main>
+			<h1>Generate Beautiful Color Palettes</h1>
+			<h2>
+				Choose the first color and the color scheme, or just click a random
+				button if you're feeling lucky!
+			</h2>
 			<header id="header" class="header">
 				<p id="loading-message" role="status"></p>
 				<p id="error-message" role="alert"></p>
@@ -40,11 +50,19 @@
 					<button class="submit-button" id="submit-button" type="submit">
 						Select a color scheme
 					</button>
+					<button
+						class="submit-button"
+						id="refresh"
+						onClick="window.location.reload();"
+					>
+						🔄 Random
+					</button>
 				</form>
 			</header>
 			<article class="colors-container" id="colors-container">
 				<!-- the divs with colors will render here -->
 			</article>
 		</main>
+		<footer>Made by Margarita Nikulina @ 2026</footer>
 	</body>
 </html>

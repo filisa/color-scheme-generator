@@ -18,9 +18,25 @@ body {
 	--text-color: #d5d4d8;
 }
 
+h1 {
+	margin: 2vw;
+	font-size: 2rem;
+	font-family: var(--base-font);
+	font-weight: 300;
+	text-align: center;
+}
+
+h2 {
+	margin: 2vw;
+	font-size: 1.4rem;
+	font-family: var(--base-font);
+	font-weight: 100;
+	text-align: center;
+}
+
 .choose-color-and-scheme-form {
 	display: grid;
-	grid-template-columns: auto minmax(0, 1fr) auto;
+	grid-template-columns: 0.5fr 1.8fr 0.5fr 0.5fr;
 	padding: clamp(1rem, 4vw, 3rem);
 	background-color: var(--background-color);
 	gap: clamp(0.75rem, 2vw, 1.5rem);
@@ -186,4 +202,17 @@ select::picker-icon {
 	.color-code {
 		font-size: 0.9rem;
 	}
+
+	h1,
+	h2 {
+		margin: 4vw;
+	}
+}
+
+footer {
+	margin: 2vw;
+	font-size: 0.8rem;
+	font-family: var(--base-font);
+	font-weight: 100;
+	text-align: center;
 }

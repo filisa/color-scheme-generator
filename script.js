@@ -4,6 +4,7 @@ const form = document.getElementById("choose-color-and-scheme-form");
 const select = document.getElementById("choose-scheme");
 let isLoading = false;
 let lastGeneratedColor = null;
+let lastColorScheme = null;
 
 const initialColor = () => {
 	let a = Math.floor(Math.random() * 0x1000000);
@@ -24,6 +25,7 @@ async function fetchColors(color, scheme) {
 		const data = await response.json();
 		addColorsToDivs(data);
 		lastGeneratedColor = color;
+		lastColorScheme = scheme;
 	} catch (error) {
 		renderErrorMessage(error);
 		console.log(error);
@@ -71,7 +73,8 @@ function addColorsToDivs(data) {
 form.addEventListener("submit", async function (e) {
 	e.preventDefault();
 	let color = selectedColor.value.slice(1);
-	if (color === lastGeneratedColor) return;
+	let scheme = select.value;
+	if (color === lastGeneratedColor && scheme === lastColorScheme) return;
 	await generatePalette(color);
 });
 
